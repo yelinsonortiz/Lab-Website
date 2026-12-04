@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>TrustSec AI Lab · UAlbany</title>
+
+<style>
+  :root {
+    --background: #cececf;
+    --card: #efbe42;
+    --text: #480bbb;
+    --text2: #7700ff;
+    --border: #000000;
+    --accent: #290046;
+
+    box-sizing: border-box;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    line-height: 1.6;
+  }
+
+  h1, h2, h3 { line-height: 1.2; margin: 0 0 12px; }
+  h1 { font-size: 44px; }
+  h2 { font-size: 30px; }
+  h3 { font-size: 20px; }
+
+  p { margin: 0 0 12px; }
+  a { color: var(--accent); }
+  a:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+
+  .container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  section {
+    padding: 56px 0;
+    border-top: 1px solid var(--border);
+  }
+
+  .light { color: var(--text2); }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--accent);
+    border-radius: 6px;
+    padding: 20px;
+  }
+  .card p, .card ul { margin: 0; color: var(--text2); }
+  .card ul { padding-left: 20px; }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 12px 24px;
+    padding: 20px 0;
+  }
+  nav .name { font-weight: bold; font-size: 20px; color: var(--text); text-decoration: none; }
+  nav .links { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+  nav .links a { text-decoration: none; color: var(--text2); font-size: 16px; }
+  nav .links a:hover { color: var(--accent); }
+
+  .home { padding: 56px 0; }
+  .home p { font-size: 20px; max-width: 640px; }
+
+  .button {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 6px;
+    background: var(--accent);
+    color: var(--background);
+    text-decoration: none;
+    font-weight: bold;
+  }
+
+  .members { list-style: none; padding: 0; margin: 0; }
+  .members li { padding: 12px 0; border-bottom: 1px solid var(--border); }
+  .members .role { color: var(--text2); font-size: 16px; }
+
+  footer { border-top: 1px solid var(--border); padding: 48px 0; }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+  <nav>
+    <a class="name" href="#home">TrustSec AI Lab</a>
+    <div class="links">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#news">News</a>
+      <a href="#members">Members</a>
+      <a href="#education">Education</a>
+      <a href="#publications">Publications</a>
+      <a href="#awards">Awards</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </nav>
+</div>
+
+<div class="container home" id="home">
+  <h1>AI that holds up against AI-driven threats.</h1>
+  <p class="light">
+    TrustSec AI Lab at UAlbany builds robust, resilient models that detect,
+    withstand, and mitigate emerging cyber threats.
+  </p>
+  <a class="button" href="#research">See our research</a>
+</div>
+
+<section id="about">
+  <div class="container">
+    <h2>About the lab</h2>
+    <p>
+      The TrustSec AI Lab advances research at the intersection of AI and
+      cybersecurity, building AI-driven solutions that improve the security,
+      robustness, and trustworthiness of interconnected digital systems.
+    </p>
+    <p class="light">
+      AI now powers decision-making across sectors by processing vast,
+      high-velocity data streams. We work to keep these systems reliable,
+      robust, and worthy of trust, protecting societal impact and
+      mission-critical operations.
+    </p>
+  </div>
+</section>
+
+<section id="research">
+  <div class="container">
+    <h2>Research focus</h2>
+    <div class="grid">
+
+      <div class="card">
+        <h3>AI hallucination and spatial robustness</h3>
+        <p>Improving how multimodal AI estimates depth and understands scenes, and reducing hallucinated visual reasoning.</p>
+      </div>
+
+      <div class="card">
+        <h3>Hyperbolic space for LLM hidden states</h3>
+        <p>Studying LLM hidden states with hyperbolic geometry to detect jailbreaks, prompt injections, and adversarial behavior.</p>
+      </div>
+
+      <div class="card">
+        <h3>Explainability and piecewise-linear defenses</h3>
+        <p>Using interpretable piecewise-linear models to build transparent, robust defenses for tabular AI systems.</p>
+      </div>
+
+      <div class="card">
+        <h3>GraphRAG poisoning</h3>
+        <p>Detecting and defending against poisoned graph-based evidence that can mislead retrieval-augmented AI systems.</p>
+      </div>
+
+    </div>
+
+    <h3 style="margin-top: 40px;">Foundational work</h3>
+    <p class="light">Core machine learning and deep learning research to find vulnerabilities and build defenses against adversarial AI.</p>
+    <ul class="light">
+      <li>Large language models: risks, attacks, and secure deployment</li>
+      <li>Network security: threat detection in distributed environments</li>
+      <li>Data leakage: preventing exposure and model inversion</li>
+      <li>Adversarial AI: attacks, robustness analysis, certified defenses</li>
+    </ul>
+  </div>
+</section>
+
+<section id="news">
+  <div class="container">
+    <h2>News</h2>
+    <p class="light">Lab announcements will be posted here.</p>
+  </div>
+</section>
+
+<section id="members">
+  <div class="container">
+    <h2>Members</h2>
+    <ul class="members">
+      <li><b>Nour Alhussien</b><br><span class="role">Lab director · Assistant Professor, Department of Cybersecurity, UAlbany</span></li>
+      <li><b>Mohammad Tehabsim</b><br><span class="role">Ph.D. student</span></li>
+      <li><b>Basel Alhousani</b><br><span class="role">Ph.D. student</span></li>
+      <li><b>Nisha Gautam</b><br><span class="role">Ph.D. student</span></li>
+      <li><b>Rubyat Tasnuva Hasan</b><br><span class="role">Ph.D. student</span></li>
+      <li><b>Wajahat Hussain</b><br><span class="role">Undergraduate student, Cybersecurity</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="education">
+  <div class="container">
+    <h2>Education and collaboration</h2>
+    <p class="light">
+      The lab is open to undergraduate and graduate students with Python
+      experience who want to work on top-trending topics in trustworthy AI
+      and security.
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Students learn to</h3>
+        <ul>
+          <li>Evaluate AI models for evasion, poisoning, prompt injection, jailbreaks, and hallucination failures</li>
+          <li>Design and validate robust defenses, including certified robustness and explainable AI</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>UAlbany research labs</h3>
+        <ul>
+          <li>Deep learning and transfer learning for data curation</li>
+          <li>Federated learning and differential privacy for health IoT</li>
+          <li>Behavioral analytics for cyber and physical threats</li>
+          <li>Anomaly detection to support red teams</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Government agencies</h3>
+        <p>Applying machine learning to assess how susceptible AI systems are to phishing attacks, especially during environmental and societal crises.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="publications">
+  <div class="container">
+    <h2>Publications</h2>
+    <p class="light">Papers from the lab will be listed here.</p>
+  </div>
+</section>
+
+<section id="awards">
+  <div class="container">
+    <h2>Awards and funding</h2>
+    <p class="light">Grants and honors will be listed here.</p>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="container">
+    <h2>Contact</h2>
+    <p>Location: ETEC 310, University at Albany</p>
+    <p>Email: <a href="mailto:nalhussien@albany.edu">nalhussien@albany.edu</a></p>
+  </div>
+</footer>
+
+</body>
+</html>
